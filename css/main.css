@@ -1,0 +1,210 @@
+@charset "UTF-8";
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  font-size: 16px;
+  background: rgb(255, 255, 255);
+  min-height: 100vh;
+  font-family: "Raleway";
+}
+
+.container {
+  max-width: 1170px;
+  margin: 0 auto;
+}
+
+.header {
+  padding: 20px 0;
+}
+
+.subtitle {
+  font-weight: 500;
+  font-style: 18px;
+  line-height: 24px;
+  text-align: center;
+  color: #898f8f;
+  text-transform: uppercase;
+  padding-top: 120px;
+}
+
+.title {
+  font-weight: 900;
+  font-family: "Roboto";
+  font-size: 60px;
+  line-height: 66px;
+  text-align: center;
+  text-transform: uppercase;
+  margin-top: 15px;
+  margin-bottom: 40px;
+  color: #ffcc00;
+}
+
+.line {
+  display: inline-block;
+  width: 440px;
+  height: 1px;
+  background: #ffcc00;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1;
+  position: relative;
+}
+.line-icon {
+  z-index: 2;
+  position: absolute;
+  right: 210px;
+  top: -10px;
+}
+
+.flex-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  position: relative;
+  gap: 180px;
+}
+.flex-container::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 1px;
+  height: 100%;
+  background-color: #ffcc00;
+  z-index: 5;
+  margin-top: 20px;
+}
+
+.photo {
+  width: 430px;
+  height: 430px;
+  position: relative;
+  border: 1px solid #ffcc00;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 85px 0px;
+}
+.photo::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: white;
+  transform: rotate(45deg);
+  z-index: 0;
+}
+.photo-inner {
+  width: 400px;
+  height: 400px;
+  z-index: 3;
+}
+.photo-inner img {
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+}
+
+.info {
+  padding-top: 70px;
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.info__name {
+  font-family: "Roboto";
+  font-size: 36px;
+  text-align: center;
+  line-height: 100%;
+  color: #666666;
+  padding-bottom: 30px;
+  position: relative; /* обязательно */
+  display: inline-block;
+  padding-bottom: 15px; /* место для линии */
+}
+.info__name::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100px; /* длина линии */
+  height: 1px; /* толщина */
+  background-color: #f5b400; /* жёлтый */
+}
+.info__profession {
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 36px;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #666666;
+  padding: 30px 0;
+}
+.info__social {
+  margin: 0 auto;
+}
+.info__social-link {
+  padding-left: 5px;
+}
+.info__social {
+  padding-bottom: 50px;
+}
+.info__description {
+  text-align: center;
+  font-family: "Raleway";
+  font-size: 14px;
+  line-height: 24px;
+  letter-spacing: 0%;
+  color: #333333;
+  height: 116px;
+  font-weight: 500;
+  width: 430px;
+  position: relative;
+}
+.info__button {
+  margin-top: 50px;
+  border: 1px solid #ffcc00;
+  color: #666666;
+  font-family: "Open Sans";
+  font-size: 14px;
+  line-height: 14px;
+  letter-spacing: 0%;
+  text-transform: uppercase;
+  text-align: center;
+  width: 118px;
+  height: 24px;
+  margin-left: 157px;
+}
+
+.border_dashed {
+  display: inline-block;
+  width: 20px;
+  height: 4px;
+  background: #ffcc00;
+  position: absolute;
+  bottom: -26px;
+  right: 208px;
+}
+.border_dashed::before, .border_dashed::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  width: 10px;
+  height: 100%;
+  background: #ffcc00;
+}
+.border_dashed::before {
+  right: 25px;
+}
+.border_dashed::after {
+  left: 25px;
+}/*# sourceMappingURL=main.css.map */
